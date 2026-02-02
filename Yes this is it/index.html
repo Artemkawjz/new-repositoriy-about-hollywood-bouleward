@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Hollywood — Interactive Guide</title>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <div class="brand">
+        <span class="brand__dot"></span>
+        <span class="brand__name">HOLLYWOOD</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="#about" data-i18n="nav.about">About</a>
+        <a class="nav__link" href="#places" data-i18n="nav.places">Places</a>
+        <a class="nav__link" href="#timeline" data-i18n="nav.timeline">Timeline</a>
+        <a class="nav__link" href="#history" data-i18n="nav.history">History tree</a>
+        <a class="nav__link" href="#explore" data-i18n="nav.explore">Explore</a>
+        <a class="nav__link" href="#travel" data-i18n="nav.travel">Travel tips</a>
+        <a class="nav__link" href="#game" data-i18n="nav.game">Game</a>
+        <a class="nav__link" href="#quiz" data-i18n="nav.quiz">Quiz</a>
+        <a class="nav__link" href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="nav__link" href="#map" data-i18n="nav.map">Map</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="themeBtn" type="button" aria-label="Toggle theme">
+          <span class="icon" aria-hidden="true">☾</span>
+          <span class="hide-sm" data-i18n="actions.theme">Theme</span>
+        </button>
+
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn" id="langRu" type="button">RU</button>
+          <button class="lang__btn" id="langEn" type="button">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="badge" data-i18n="hero.badge">Interactive city guide</p>
+          <h1 class="hero__title" data-i18n="hero.title">Hollywood: the heart of the movie world</h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Discover iconic places, facts, history, and test yourself with a short quiz — all in one page.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#places" data-i18n="hero.cta1">Explore places</a>
+            <a class="btn btn--ghost" href="#game" data-i18n="hero.cta2">Play the game</a>
+          </div>
+
+          <div class="stats" aria-label="Quick facts">
+            <div class="stat">
+              <div class="stat__num" data-count="1911">0</div>
+              <div class="stat__label" data-i18n="hero.stat1">First film studio era</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-count="2700" data-suffix="+">0</div>
+              <div class="stat__label" data-i18n="hero.stat2">Stars on Walk of Fame</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-count="1">0</div>
+              <div class="stat__label" data-i18n="hero.stat3">Legendary sign</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card card" role="note" aria-label="Tip">
+          <h3 data-i18n="hero.tipTitle">Tip</h3>
+          <p data-i18n="hero.tipText">
+            Switch language (RU/EN) and theme. Your choice is saved automatically.
+          </p>
+          <div class="chips">
+            <span class="chip" data-i18n="hero.chip1">History</span>
+            <span class="chip" data-i18n="hero.chip2">Travel tips</span>
+            <span class="chip" data-i18n="hero.chip3">Game</span>
+            <span class="chip" data-i18n="hero.chip4">Map</span>
+          </div>
+
+          <div class="mini">
+            <div class="mini__title" data-i18n="hero.miniTitle">For presentation</div>
+            <ul class="mini__list">
+              <li data-i18n="hero.mini1">Interactive i18n (RU/EN) + theme</li>
+              <li data-i18n="hero.mini2">History tree with eras</li>
+              <li data-i18n="hero.mini3">Budget calculator + safety tips</li>
+              <li data-i18n="hero.mini4">Game that focuses Google map</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="about.title">What is Hollywood?</h2>
+          <p class="section__desc" data-i18n="about.desc">
+            Hollywood is a neighborhood in Los Angeles and a symbol of the global film industry.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3 data-i18n="about.card1.title">A place & a brand</h3>
+            <p data-i18n="about.card1.text">
+              It’s both a real district and a metaphor for cinema, studios, celebrities, and pop culture.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="about.card2.title">Why it happened here</h3>
+            <p data-i18n="about.card2.text">
+              Climate, landscapes, and early studio growth made Los Angeles a perfect production hub.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="about.card3.title">What to see</h3>
+            <p data-i18n="about.card3.text">
+              The Walk of Fame, TCL Chinese Theatre, Hollywood Sign viewpoints, studios, museums, and more.
+            </p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <div class="callout__icon" aria-hidden="true">🎬</div>
+          <div>
+            <h3 data-i18n="about.callout.title">Mini fact</h3>
+            <p data-i18n="about.callout.text">
+              The “Hollywood” sign originally read “Hollywoodland” and was created as a real estate advertisement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLACES -->
+    <section class="section" id="places">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="places.title">Top places</h2>
+          <p class="section__desc" data-i18n="places.desc">
+            Click a place to focus it on the map and see details.
+          </p>
+        </div>
+
+        <div class="places">
+          <button class="place" type="button" data-place="walk">
+            <div class="place__title" data-i18n="places.walk.title">Walk of Fame</div>
+            <div class="place__text" data-i18n="places.walk.text">Stars embedded in sidewalks along Hollywood Boulevard.</div>
+          </button>
+
+          <button class="place" type="button" data-place="tcl">
+            <div class="place__title" data-i18n="places.tcl.title">TCL Chinese Theatre</div>
+            <div class="place__text" data-i18n="places.tcl.text">Famous forecourt with celebrity handprints.</div>
+          </button>
+
+          <button class="place" type="button" data-place="sign">
+            <div class="place__title" data-i18n="places.sign.title">Hollywood Sign Viewpoints</div>
+            <div class="place__text" data-i18n="places.sign.text">Best photo spots and hiking routes nearby.</div>
+          </button>
+
+          <button class="place" type="button" data-place="observatory">
+            <div class="place__title" data-i18n="places.observatory.title">Griffith Observatory</div>
+            <div class="place__text" data-i18n="places.observatory.text">City views, space exhibits, classic film location.</div>
+          </button>
+
+          <button class="place" type="button" data-place="museum">
+            <div class="place__title" data-i18n="places.museum.title">Academy Museum of Motion Pictures</div>
+            <div class="place__text" data-i18n="places.museum.text">Modern museum dedicated to cinema history and craft.</div>
+          </button>
+
+          <button class="place" type="button" data-place="studios">
+            <div class="place__title" data-i18n="places.studios.title">Studio Tours</div>
+            <div class="place__text" data-i18n="places.studios.text">Backlots, sets, and production secrets (varies by studio).</div>
+          </button>
+        </div>
+
+        <div class="note">
+          <strong data-i18n="places.noteTitle">Note:</strong>
+          <span data-i18n="places.noteText">Coordinates are approximate for demo. You can adjust them in app.js.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="timeline.title">Timeline</h2>
+          <p class="section__desc" data-i18n="timeline.desc">
+            A short but meaningful overview: how the district became a symbol of cinema.
+          </p>
+        </div>
+
+        <div class="timeline" role="list">
+          <div class="titem" role="listitem">
+            <div class="titem__year">1900–1910s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t1.title">The move to the West</h3>
+              <p data-i18n="timeline.t1.text">Filmmakers choose Southern California for sun, varied landscapes and year-round shooting.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t1.b1">New studios and backlots appear</li>
+                <li data-i18n="timeline.t1.b2">The “studio system” begins forming</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">1920s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t2.title">Silent era & star culture</h3>
+              <p data-i18n="timeline.t2.text">Big premieres, fan magazines, and the first global stars shape the image of Hollywood.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t2.b1">Comedy and melodrama dominate</li>
+                <li data-i18n="timeline.t2.b2">Cinemas become mass entertainment</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">1930s–40s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t3.title">Golden Age</h3>
+              <p data-i18n="timeline.t3.text">Sound films, musicals and classic genres. Studios control production and distribution.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t3.b1">Genre “grammar” is created</li>
+                <li data-i18n="timeline.t3.b2">Iconic actors become cultural symbols</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">1950s–60s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t4.title">Television challenge</h3>
+              <p data-i18n="timeline.t4.text">Hollywood competes with TV: widescreen formats, spectacular shows and new marketing.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t4.b1">Bigger spectacle, bigger budgets</li>
+                <li data-i18n="timeline.t4.b2">Changing audience habits</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">1970s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t5.title">New Hollywood</h3>
+              <p data-i18n="timeline.t5.text">Directors take risks: realism, auteur style, and fresh genres.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t5.b1">Anti-heroes and experiments</li>
+                <li data-i18n="timeline.t5.b2">The blockbuster model emerges</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">1990s–2010s</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t6.title">Franchises & digital era</h3>
+              <p data-i18n="timeline.t6.text">CGI changes production. Major franchises shape global box office.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t6.b1">Marketing becomes worldwide</li>
+                <li data-i18n="timeline.t6.b2">The “IP era” (sequels, universes)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="titem" role="listitem">
+            <div class="titem__year">Today</div>
+            <div class="titem__body">
+              <h3 data-i18n="timeline.t7.title">Streaming & global production</h3>
+              <p data-i18n="timeline.t7.text">Streaming platforms, virtual production, and international crews reshape Hollywood’s role.</p>
+              <ul class="titem__bullets">
+                <li data-i18n="timeline.t7.b1">Hybrid releases (cinema + online)</li>
+                <li data-i18n="timeline.t7.b2">New tech: LED stages, real-time VFX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORY TREE -->
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="history.title">History tree</h2>
+          <p class="section__desc" data-i18n="history.desc">
+            Choose an era to open a “branch” with key ideas, people, and changes.
+          </p>
+        </div>
+
+        <div class="history card card--soft">
+          <div class="history__tabs" role="tablist" aria-label="History eras">
+            <button class="tab is-active" type="button" data-era="silent" role="tab" aria-selected="true" data-i18n="history.tabs.silent">Silent era</button>
+            <button class="tab" type="button" data-era="golden" role="tab" aria-selected="false" data-i18n="history.tabs.golden">Golden Age</button>
+            <button class="tab" type="button" data-era="new" role="tab" aria-selected="false" data-i18n="history.tabs.new">New Hollywood</button>
+            <button class="tab" type="button" data-era="blockbuster" role="tab" aria-selected="false" data-i18n="history.tabs.blockbuster">Blockbusters</button>
+            <button class="tab" type="button" data-era="streaming" role="tab" aria-selected="false" data-i18n="history.tabs.streaming">Streaming era</button>
+          </div>
+
+          <div class="history__panel" id="historyPanel" role="region" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="explore.title">Explore: films, studios, people</h2>
+          <p class="section__desc" data-i18n="explore.desc">
+            Search and filter cards. Click any item to open details.
+          </p>
+        </div>
+
+        <div class="explore card card--soft">
+          <div class="explore__controls">
+            <div class="field">
+              <label class="field__label" for="exploreSearch" data-i18n="explore.searchLabel">Search</label>
+              <input class="field__input" id="exploreSearch" type="search" placeholder="Search..." />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="exploreType" data-i18n="explore.typeLabel">Type</label>
+              <select class="field__select" id="exploreType">
+                <option value="all" data-i18n="explore.typeAll">All</option>
+                <option value="film" data-i18n="explore.typeFilm">Films</option>
+                <option value="studio" data-i18n="explore.typeStudio">Studios</option>
+                <option value="person" data-i18n="explore.typePerson">People</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="exploreEra" data-i18n="explore.eraLabel">Era</label>
+              <select class="field__select" id="exploreEra">
+                <option value="all" data-i18n="explore.eraAll">Any</option>
+                <option value="classic" data-i18n="explore.eraClassic">Classic</option>
+                <option value="new" data-i18n="explore.eraNew">New Hollywood</option>
+                <option value="modern" data-i18n="explore.eraModern">Modern</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="exploreSort" data-i18n="explore.sortLabel">Sort</label>
+              <select class="field__select" id="exploreSort">
+                <option value="name" data-i18n="explore.sortName">By name</option>
+                <option value="yearDesc" data-i18n="explore.sortYearDesc">Newest first</option>
+                <option value="yearAsc" data-i18n="explore.sortYearAsc">Oldest first</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="explore__meta">
+            <span class="muted" id="exploreCount">—</span>
+            <button class="btn btn--ghost" type="button" id="exploreReset" data-i18n="explore.reset">Reset</button>
+          </div>
+
+          <div class="explore__grid" id="exploreGrid" aria-label="Explore cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAVEL -->
+    <section class="section" id="travel">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="travel.title">Travel: cost, safety, best time</h2>
+          <p class="section__desc" data-i18n="travel.desc">
+            A practical section for a presentation: budget, planning, safety and checklist.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3 data-i18n="travel.c1.title">Best time to visit</h3>
+            <p data-i18n="travel.c1.text">Comfortable weather: spring and autumn. Summer can be hot and crowded.</p>
+            <ul class="list">
+              <li data-i18n="travel.c1.b1">Morning for photos</li>
+              <li data-i18n="travel.c1.b2">Weekdays are calmer</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="travel.c2.title">Safety basics</h3>
+            <p data-i18n="travel.c2.text">Stick to busy streets, keep valuables secure, and use official transport.</p>
+            <ul class="list">
+              <li data-i18n="travel.c2.b1">Don’t flash expensive gear</li>
+              <li data-i18n="travel.c2.b2">Plan routes in advance</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="travel.c3.title">Money & tickets</h3>
+            <p data-i18n="travel.c3.text">Many things are free: Walk of Fame, views, some museums on special days.</p>
+            <ul class="list">
+              <li data-i18n="travel.c3.b1">Set a daily limit</li>
+              <li data-i18n="travel.c3.b2">Book studio tours early</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="budget card card--soft">
+          <div class="budget__head">
+            <h3 data-i18n="travel.calc.title">Mini budget calculator</h3>
+            <p class="muted" data-i18n="travel.calc.desc">Estimate a simple trip budget (demo numbers).</p>
+          </div>
+
+          <div class="budget__grid">
+            <div class="field">
+              <label class="field__label" for="days" data-i18n="travel.calc.days">Days</label>
+              <input class="field__input" id="days" type="number" min="1" max="30" value="3" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="daily" data-i18n="travel.calc.daily">Daily budget (USD)</label>
+              <input class="field__input" id="daily" type="number" min="10" max="1000" value="120" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="extras" data-i18n="travel.calc.extras">Extras (tickets, tours)</label>
+              <input class="field__input" id="extras" type="number" min="0" max="5000" value="80" />
+            </div>
+
+            <div class="budget__result" aria-live="polite">
+              <div class="budget__big" id="budgetTotal">$—</div>
+              <div class="muted" id="budgetHint" data-i18n="travel.calc.hint">Total estimate</div>
+            </div>
+          </div>
+
+          <div class="check">
+            <h4 class="check__title" data-i18n="travel.check.title">Checklist</h4>
+            <div class="check__grid">
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i1">Comfortable shoes</span></label>
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i2">Water + sunscreen</span></label>
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i3">Offline map screenshot</span></label>
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i4">Tickets/bookings</span></label>
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i5">Powerbank</span></label>
+              <label class="check__item"><input type="checkbox" /> <span data-i18n="travel.check.i6">Budget limit</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section class="section" id="game">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="game.title">Mini-game: guess the place</h2>
+          <p class="section__desc" data-i18n="game.desc">
+            Choose the correct place. The map will focus your answer.
+          </p>
+        </div>
+
+        <div class="game card card--soft">
+          <div class="game__top">
+            <div class="game__meta">
+              <span id="gameRound">1/5</span>
+              <span class="dot">•</span>
+              <span id="gameScore" data-i18n="game.score">Score: 0</span>
+            </div>
+            <div class="game__controls">
+              <button class="btn btn--ghost" type="button" id="gameRestart" data-i18n="game.restart">Restart</button>
+              <button class="btn btn--primary" type="button" id="gameNext" data-i18n="game.next">Next</button>
+            </div>
+          </div>
+
+          <h3 class="game__q" id="gameQuestion">—</h3>
+          <div class="game__answers" id="gameAnswers" role="group" aria-label="Game answers"></div>
+          <p class="game__hint" id="gameHint" aria-live="polite"></p>
+
+          <div class="celebrate" id="gameCelebrate" hidden>
+            <div class="celebrate__badge" id="gameCelebrateBadge">—</div>
+            <h4 class="celebrate__title" id="gameCelebrateTitle">—</h4>
+            <p class="celebrate__text" id="gameCelebrateText">—</p>
+
+            <div class="celebrate__row">
+              <button class="btn btn--primary" type="button" id="gamePlayAgain">Сыграть ещё</button>
+              <a class="btn btn--ghost" href="#quiz" id="gameToQuiz">Перейти к тесту</a>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong data-i18n="game.noteT">Hint:</strong>
+            <span data-i18n="game.noteX">After answering, scroll to the map to see the focus.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="quiz.title">Quick quiz</h2>
+          <p class="section__desc" data-i18n="quiz.desc">5 questions. Instant results.</p>
+        </div>
+
+        <div class="quiz card card--soft">
+          <div class="quiz__top">
+            <div class="quiz__progress">
+              <div class="quiz__bar" id="quizBar"></div>
+            </div>
+            <div class="quiz__meta">
+              <span id="quizStep">1/5</span>
+              <span class="dot">•</span>
+              <span id="quizScore" data-i18n="quiz.score">Score: 0</span>
+            </div>
+          </div>
+
+          <h3 class="quiz__q" id="quizQuestion"></h3>
+          <div class="quiz__answers" id="quizAnswers" role="group" aria-label="Answers"></div>
+
+          <div class="quiz__bottom">
+            <button class="btn btn--ghost" type="button" id="quizPrev" data-i18n="quiz.prev">Back</button>
+            <button class="btn btn--primary" type="button" id="quizNext" data-i18n="quiz.next">Next</button>
+            <button class="btn btn--ghost" type="button" id="quizRestart" data-i18n="quiz.restart">Restart</button>
+          </div>
+
+          <p class="quiz__hint" id="quizHint" aria-live="polite"></p>
+
+          <div class="celebrate" id="quizCelebrate" hidden>
+            <div class="celebrate__badge" id="quizCelebrateBadge">—</div>
+            <h4 class="celebrate__title" id="quizCelebrateTitle">—</h4>
+            <p class="celebrate__text" id="quizCelebrateText">—</p>
+
+            <div class="celebrate__row">
+              <button class="btn btn--primary" type="button" id="quizTryAgain">Пройти ещё раз</button>
+              <a class="btn btn--ghost" href="#map" id="quizToMap">Показать на карте</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="faq.title">FAQ</h2>
+          <p class="section__desc" data-i18n="faq.desc">Common questions about Hollywood.</p>
+        </div>
+
+        <div class="accordion">
+          <button class="acc__btn" type="button" aria-expanded="false">
+            <span data-i18n="faq.q1.q">Is Hollywood a city?</span>
+            <span class="acc__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc__panel" hidden>
+            <p data-i18n="faq.q1.a">No. It’s a neighborhood in Los Angeles, California.</p>
+          </div>
+
+          <button class="acc__btn" type="button" aria-expanded="false">
+            <span data-i18n="faq.q2.q">Can you hike to the Hollywood Sign?</span>
+            <span class="acc__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc__panel" hidden>
+            <p data-i18n="faq.q2.a">You can hike to viewpoints near it, but access right behind the sign is restricted.</p>
+          </div>
+
+          <button class="acc__btn" type="button" aria-expanded="false">
+            <span data-i18n="faq.q3.q">Where are premieres usually held?</span>
+            <span class="acc__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc__panel" hidden>
+            <p data-i18n="faq.q3.a">Often at famous theaters like the Chinese Theatre, but it varies.</p>
+          </div>
+
+          <!-- ✅ FIXED: removed duplicate span -->
+          <button class="acc__btn" type="button" aria-expanded="false">
+            <span data-i18n="faq.q4.q">Is the Walk of Fame free?</span>
+            <span class="acc__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="acc__panel" hidden>
+            <p data-i18n="faq.q4.a">Yes — it’s a public sidewalk, open any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP (Google iframe, no API key) -->
+    <section class="section" id="map">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="map.title">Interactive map</h2>
+          <p class="section__desc" data-i18n="map.desc">Click a place (or play the game) — the Google map will focus it.</p>
+        </div>
+
+        <div class="map card card--soft">
+          <div class="map__box map__box--gmap" aria-label="Map">
+            <iframe
+              id="gmapFrame"
+              title="Google Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=34.102,-118.329&z=12&output=embed">
+            </iframe>
+          </div>
+
+          <div class="map__info">
+            <h3 id="mapTitle" class="map__title">—</h3>
+            <p id="mapText" class="map__text">—</p>
+            <div class="map__row">
+              <button class="btn btn--ghost" type="button" id="mapReset" data-i18n="map.reset">Reset view</button>
+              <a class="btn btn--primary" href="#top" data-i18n="map.toTop">Back to top</a>
+              <a class="btn btn--ghost" id="mapOpen" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps?q=34.102,-118.329&z=12"
+                 data-i18n="map.open">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="tiny" data-i18n="map.credit">Google Maps embed (no API key). Some features are limited.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--footer">
+          <span class="brand__dot"></span>
+          <span class="brand__name">HOLLYWOOD</span>
+        </div>
+        <p class="footer__text" data-i18n="footer.text">
+          School project: interactive one-page site with i18n, history, tips, quiz, game, and map.
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#history" data-i18n="nav.history">History tree</a>
+        <a href="#travel" data-i18n="nav.travel">Travel tips</a>
+        <a href="#game" data-i18n="nav.game">Game</a>
+        <a href="#quiz" data-i18n="nav.quiz">Quiz</a>
+        <a href="#map" data-i18n="nav.map">Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Explore modal -->
+  <div class="modal" id="exploreModal" hidden aria-modal="true" role="dialog" aria-label="Details">
+    <div class="modal__card">
+      <button class="modal__close" id="exploreModalClose" type="button" aria-label="Close">✕</button>
+      <div class="modal__badge" id="exploreModalBadge">—</div>
+      <h3 class="modal__title" id="exploreModalTitle">—</h3>
+      <p class="modal__meta" id="exploreModalMeta">—</p>
+      <p class="modal__text" id="exploreModalText">—</p>
+      <div class="modal__tags" id="exploreModalTags"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
